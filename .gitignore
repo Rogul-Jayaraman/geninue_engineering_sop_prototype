@@ -1,0 +1,8 @@
+node_modules
+dist
+tsconfig.tsbuildinfo
+*.local
+.env
+.env.*
+.DS_Store
+.agent-cache
